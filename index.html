@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Економіка Газової Генерації: Apple Style</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --apple-bg: #000000;
+            --apple-card: #1c1c1e;
+            --apple-text: #f5f5f7;
+            --apple-text-secondary: #86868b;
+            --apple-blue: #007aff;
+            --apple-green: #30d158;
+            --apple-orange: #ff9f0a;
+            --apple-red: #ff453a;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                        url('https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&q=80&w=2000') no-repeat center center fixed;
+            background-size: cover;
+            color: var(--apple-text);
+            margin: 0;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .apple-card {
+            background-color: var(--apple-card);
+            border-radius: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .status-pill {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 6px 14px;
+            border-radius: 100px;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .hero-title {
+            letter-spacing: -0.022em;
+            line-height: 1.1;
+        }
+
+        .progress-container {
+            height: 6px;
+            background: #3a3a3c;
+            border-radius: 3px;
+            overflow: hidden;
+        }
+
+        .stat-label {
+            color: var(--apple-text-secondary);
+            font-size: 12px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.02em;
+        }
+
+        /* Адаптація для мобільних */
+        @media (max-width: 640px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen py-12 px-4 sm:px-8">
+
+    <div class="max-w-5xl mx-auto">
+        
+        <!-- Header Section -->
+        <header class="text-center mb-16">
+            <div class="flex justify-center mb-6">
+                <span class="status-pill">Аналітичний звіт 2026</span>
+            </div>
+            <h1 class="hero-title text-4xl sm:text-6xl md:text-7xl font-bold mb-6 text-white">
+                Економіка Газової<br>Генерації
+            </h1>
+            <p class="max-w-2xl mx-auto text-lg sm:text-xl text-[#86868b] font-medium leading-relaxed">
+                Обґрунтування ціни природного газу для енергетичної безпеки та інвестиційної стійкості України.
+            </p>
+        </header>
+
+        <!-- Bento Grid: Main Stats -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+            <div class="apple-card p-8 flex flex-col justify-between">
+                <div>
+                    <span class="stat-label">Прогноз РДН 2026</span>
+                    <div class="text-3xl font-bold mt-2">6 000 – 6 100</div>
+                </div>
+                <div class="mt-4 text-sm text-[#86868b]">грн/МВт·год (середня)</div>
+            </div>
+
+            <div class="apple-card p-8 border-t-4 border-t-[#30d158]">
+                <div>
+                    <span class="stat-label">Цільова ціна газу</span>
+                    <div class="text-3xl font-bold mt-2 text-[#30d158]">18 000 – 19 000</div>
+                </div>
+                <div class="mt-4 text-sm text-[#86868b]">грн/тис. м³ (з ПДВ)</div>
+            </div>
+
+            <div class="apple-card p-8">
+                <div>
+                    <span class="stat-label">Питомі витрати</span>
+                    <div class="text-3xl font-bold mt-2">0,26</div>
+                </div>
+                <div class="mt-4 text-sm text-[#86868b]">тис. м³ на 1 МВт·год</div>
+            </div>
+        </div>
+
+        <!-- Scenarios Section -->
+        <div class="apple-card p-8 md:p-12 mb-12">
+            <h2 class="text-2xl md:text-3xl font-bold mb-12 flex items-center gap-3">
+                <div class="w-1.5 h-8 bg-[#007aff] rounded-full"></div>
+                Сценарії та наслідки
+            </h2>
+
+            <div class="space-y-12">
+                <!-- Case 1 -->
+                <div class="group">
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-end mb-4 gap-2">
+                        <div>
+                            <h3 class="text-xl font-bold text-[#30d158]">ОПТИМАЛЬНИЙ РІВЕНЬ (18,5 ТИС.)</h3>
+                            <p class="text-sm text-[#86868b] mt-1">Збереження інвестиційного потенціалу</p>
+                        </div>
+                        <div class="text-left sm:text-right">
+                            <span class="text-2xl font-bold">~4 900</span>
+                            <span class="text-xs text-[#86868b] ml-1 uppercase font-bold">Собівартість</span>
+                        </div>
+                    </div>
+                    <div class="progress-container">
+                        <div class="h-full bg-[#30d158] w-[60%]"></div>
+                    </div>
+                    <p class="mt-3 text-sm font-semibold text-[#30d158]">Прибуток до оподаткування: ~1 150 грн/МВт·год</p>
+                </div>
+
+                <!-- Case 2 -->
+                <div class="group">
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-end mb-4 gap-2">
+                        <div>
+                            <h3 class="text-xl font-bold text-[#ff9f0a]">РІВЕНЬ ТЕЦ (21 ТИС.)</h3>
+                            <p class="text-sm text-[#86868b] mt-1">Низька окупність інвестицій</p>
+                        </div>
+                        <div class="text-left sm:text-right">
+                            <span class="text-2xl font-bold">5 559</span>
+                            <span class="text-xs text-[#86868b] ml-1 uppercase font-bold">Собівартість</span>
+                        </div>
+                    </div>
+                    <div class="progress-container">
+                        <div class="h-full bg-[#ff9f0a] w-[82%]"></div>
+                    </div>
+                    <p class="mt-3 text-sm font-semibold text-[#ff9f0a]">Прибуток до оподаткування: 441 – 541 грн/МВт·год</p>
+                </div>
+
+                <!-- Case 3 -->
+                <div class="group">
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-end mb-4 gap-2">
+                        <div>
+                            <h3 class="text-xl font-bold text-[#ff453a]">КОМЕРЦІЙНА ЦІНА (28 ТИС.)</h3>
+                            <p class="text-sm text-[#86868b] mt-1 italic">Ризик повної зупинки енергоблоків</p>
+                        </div>
+                        <div class="text-left sm:text-right">
+                            <span class="text-2xl font-bold text-[#ff453a]">7 227</span>
+                            <span class="text-xs text-[#86868b] ml-1 uppercase font-bold">Собівартість</span>
+                        </div>
+                    </div>
+                    <div class="progress-container">
+                        <div class="h-full bg-[#ff453a] w-[100%]"></div>
+                    </div>
+                    <p class="mt-3 text-sm font-semibold text-[#ff453a] uppercase">Збиток: від -1 127 грн/МВт·год</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Proposals & Effects -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- Proposals -->
+            <div class="apple-card p-10 border-l-4 border-l-[#007aff]">
+                <h3 class="text-2xl font-bold mb-8">Пропозиція Асоціації</h3>
+                <div class="space-y-6">
+                    <div class="flex items-start gap-4">
+                        <div class="w-2 h-2 rounded-full bg-[#007aff] mt-2.5 shrink-0"></div>
+                        <p class="text-[#f5f5f7] leading-snug">Поширити ПСО на <strong>всіх виробників</strong> електроенергії на природному газі.</p>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="w-2 h-2 rounded-full bg-[#007aff] mt-2.5 shrink-0"></div>
+                        <p class="text-[#f5f5f7] leading-snug">Встановити граничну ціну палива на рівні <strong>18 000 – 19 000 грн</strong>.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Effects -->
+            <div class="apple-card p-10 border-l-4 border-l-[#30d158]">
+                <h3 class="text-2xl font-bold mb-8">Очікуваний ефект</h3>
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center py-2 border-b border-white/5">
+                        <span class="text-[#86868b] text-sm">Відновлення генерації</span>
+                        <span class="font-bold text-[#30d158]">до 700 МВт</span>
+                    </div>
+                    <div class="flex justify-between items-center py-2 border-b border-white/5">
+                        <span class="text-[#86868b] text-sm">Зниження імпорту е/е</span>
+                        <svg class="w-4 h-4 text-[#30d158]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg>
+                    </div>
+                    <div class="flex justify-between items-center py-2 border-b border-white/5">
+                        <span class="text-[#86868b] text-sm">Зменшення небалансів</span>
+                        <span class="font-bold">Стабілізація</span>
+                    </div>
+                    <div class="flex justify-between items-center py-2 border-b border-white/5">
+                        <span class="text-[#86868b] text-sm">Економія системи</span>
+                        <span class="font-bold text-[#30d158]">5 млрд грн/рік</span>
+                    </div>
+                    <div class="flex justify-between items-center py-2 border-b border-white/5">
+                        <span class="text-[#86868b] text-sm">Надійність енергосистеми</span>
+                        <span class="font-bold">Підвищення</span>
+                    </div>
+                    <div class="flex justify-between items-center py-2">
+                        <span class="text-[#86868b] text-sm">Інвестиції у розп. ген.</span>
+                        <span class="font-bold text-[#30d158]">Стимулювання</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="mt-20 text-center">
+            <p class="text-[#86868b] text-xs font-medium uppercase tracking-widest">© 2026 Асоціація виробників електроенергії</p>
+            <p class="mt-3 text-[#424245] text-[10px] max-w-sm mx-auto">
+                Розрахунки базуються на прогнозі інфляції 8.6% та операційних витратах 10%. Всі права захищені.
+            </p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
